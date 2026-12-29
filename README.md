@@ -46,35 +46,35 @@ Defines the business question (is churn driven by price sensitivity?) and sets o
 
 **1. Only about 1 in 10 customers churned (imbalanced target)**
 
-![Churn target](task_2/images/01_churn_target.png)
+![Churn target](Task_2/images/01_churn_target.png)
 
 **2. Churn rate by category:** the churn rate differs by sales channel (about 12% vs 6%) and by customer origin (about 12.6% vs 6%). Customers without gas churn a little more (about 10% vs 8%).
 
-![Categorical columns vs churn](task_2/images/02_categorical_vs_churn.png)
+![Categorical columns vs churn](Task_2/images/02_categorical_vs_churn.png)
 
 **3. Margin columns split by churn** (blue = stayed, orange = churned): the three margin columns have a similar shape, with a few very high values.
 
-![Margins vs churn](task_2/images/04_margins_vs_churn.png)
+![Margins vs churn](Task_2/images/04_margins_vs_churn.png)
 
 **4. Customer tenure:** newer customers churn more (13.5% at 3 years, falling to as low as 4.9% at 8 years; the 12-year group is an exception at 10%).
 
-![Customer tenure vs churn](task_2/images/05_other_columns_tenure.png)
+![Customer tenure vs churn](Task_2/images/05_other_columns_tenure.png)
 
 **5. Which columns separate churners the most?** Red bars: customers with high values churn more. Blue bars: they churn less. The power-subscription margin and customer tenure stand out.
 
-![Columns that separate churners](task_2/images/07_columns_that_separate_churners.png)
+![Columns that separate churners](Task_2/images/07_columns_that_separate_churners.png)
 
 **6. Correlation heatmap:** shows which columns are almost identical (for example gross and net margin), which helps decide what to drop.
 
-![Correlation heatmap](task_2/images/08_correlation_heatmap.png)
+![Correlation heatmap](Task_2/images/08_correlation_heatmap.png)
 
 **7. Monthly average prices in 2015:** prices are stable through the year.
 
-![Monthly prices](task_2/images/09_monthly_prices.png)
+![Monthly prices](Task_2/images/09_monthly_prices.png)
 
 **8. Price features vs churn:** every price feature has a very weak link with churn, which is why price is not the main driver.
 
-![Price features vs churn](task_2/images/10_price_features_vs_churn.png)
+![Price features vs churn](Task_2/images/10_price_features_vs_churn.png)
 
 More charts (consumption, forecast, subscribed power and KDE plots) are in the Task 2 notebook.
 
